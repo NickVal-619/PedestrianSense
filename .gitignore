@@ -1,0 +1,16 @@
+# Model weights
+best_model.pth
+*.pth
+
+# Dataset images (too large for git; use Git LFS or external storage)
+dataset/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db

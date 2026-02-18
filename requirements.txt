@@ -1,0 +1,7 @@
+torch>=1.6.0
+torchvision>=0.7.0
+opencv-python>=4.1.1
+numpy>=1.19.0
+ipywidgets>=7.5.1
+traitlets>=4.3.3
+# jetbot is installed directly on the Jetson Nano — see https://github.com/NVIDIA-AI-IOT/jetbot
